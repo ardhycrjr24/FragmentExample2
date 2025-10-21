@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="desc_java">#1565C0</color>
+    <color name="desc_kotlin">#2E7D32</color>
+    <color name="desc_minimum">#C62828</color>
+</resources>
